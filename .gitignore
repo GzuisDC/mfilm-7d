@@ -53,3 +53,32 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# ---------------------------------------------------------------------------
+# ARQUIVOS DA CANON: NUNCA SUBIR (este repositório é público)
+# O git no Linux diferencia maiúsculas de minúsculas, por isso os [Rr][Oo][Mm].
+# ---------------------------------------------------------------------------
+# Dumps da ROM (o Magic Lantern grava ROM0.BIN / ROM1.BIN em ML/LOGS no cartão)
+[Rr][Oo][Mm]*.[Bb][Ii][Nn]
+[Rr][Oo][Mm]*.[Mm][Dd]5
+# Firmware da Canon (inclui também o ML-SETUP.FIR, por segurança)
+*.[Ff][Ii][Rr]
+# Qualquer outro binário: pega dumps renomeados e o autoexec.bin compilado
+*.[Bb][Ii][Nn]
+# Pacotes: o zip do Magic Lantern traz um .FIR dentro
+*.[Zz][Ii][Pp]
+*.7[Zz]
+*.[Rr][Aa][Rr]
+*.[Tt][Aa][Rr]
+*.[Tt][Aa][Rr].*
+*.[Tt][Gg][Zz]
+# Cópia do cartão e logs da câmera (podem ter número de série)
+/cartao/
+/CARTAO/
+[Ll][Oo][Gg][Ss]/
+# Fotos pessoais em RAW
+*.[Cc][Rr]2
+
+# Área de trabalho local: fontes baixadas, compilador, resultados
+/trabalho/
+*.mo
